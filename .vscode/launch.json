@@ -60,8 +60,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/manop/OneDrive/Desktop/College/Leetcode/1550. Three Consecutive Odds",
-      "program": "c:/Users/manop/OneDrive/Desktop/College/Leetcode/1550. Three Consecutive Odds/build/Debug/outDebug",
+      "cwd": "c:/Users/manop/OneDrive/Desktop/College/Leetcode/2894. Divisible and Non-divisible Sums Difference",
+      "program": "c:/Users/manop/OneDrive/Desktop/College/Leetcode/2894. Divisible and Non-divisible Sums Difference/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "C:/msys64/ucrt64/bin/gdb.exe",
       "setupCommands": [

@@ -62,5 +62,6 @@
   "terminal.integrated.env.windows": {
     "PATH": "C:\\msys64\\ucrt64\\bin;C:\\Users\\manop\\AppData\\Local\\Microsoft\\WinGet\\Packages\\PHP.PHP.8.6_Microsoft.Winget.Source_8wekyb3d8bbwe;${env:PATH}"
   },
-  "python.useEnvironmentsExtension": false
+  "python.useEnvironmentsExtension": false,
+  "C_Cpp_Runner.msvcBatchPath": "C:/Program Files/Microsoft Visual Studio/VR_NR/Community/VC/Auxiliary/Build/vcvarsall.bat"
 }
